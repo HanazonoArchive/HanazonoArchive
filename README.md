@@ -2,9 +2,9 @@
   <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,100:2c5364&height=180&section=header&text=HanazonoArchive&fontSize=42&fontColor=ffffff&animation=fadeIn" alt="HanazonoArchive" />
 </p>
 
-# Hi, I'm Jay Mark
+# Hi, I'm Jay
 
-4th year Computer Science student from Davao City.
+Computer Science Major.
 I build web apps and small desktop tools, mostly for real people and real shops.
 When I'm not coding, I'm making music or taking apart how some old game works.
 
